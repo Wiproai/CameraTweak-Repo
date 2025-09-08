@@ -1,0 +1,23 @@
+Package: com.cameratweak.virtualcam
+Version: 1.0.0-1+debug
+Architecture: iphoneos-arm64
+Maintainer: CameraTweak Developer
+Installed-Size: 64
+Filename: debs/com.cameratweak.virtualcam_1.0.0-1+debug_iphoneos-arm64.deb
+Size: 15806
+MD5sum: 81aa6cf87348dee04766748056ba8b96
+SHA1: 31f5ba115f3d1eb8a228cea5b24ccde98457ddc7
+SHA256: 118e9e833bb77ef3a44b2f0dd08592b7fa76df335f235152910a3ee06117d88e
+Section: Tweaks
+Priority: optional
+Description: Virtual Camera Tweak for iOS
+ Allows replacing camera feed with photos/videos from gallery.
+ Features:
+ - Triple volume up press to show media selection
+ - Double volume down press to show power options
+ - Background operation support
+ - Compatible with iOS 15.0-16.6.1
+Name: CameraTweak
+Author: CameraTweak Developer
+Depiction: 
+Sponsor:

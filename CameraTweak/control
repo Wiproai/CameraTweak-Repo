@@ -1,0 +1,14 @@
+Package: com.cameratweak.virtualcam
+Name: Virtual Camera Tweak
+Version: 1.0.0
+Architecture: iphoneos-arm64
+Description: Твик для замены камеры на выбранные фото/видео с поддержкой фонового режима. Активация через кнопки громкости.
+Maintainer: CameraTweak Developer
+Author: CameraTweak Developer
+Section: Tweaks
+Depends: mobilesubstrate (>= 0.9.5000), firmware (>= 15.0), firmware (<< 16.7)
+Conflicts: 
+Replaces: 
+Provides: 
+Tag: purpose::extension, compatible_min::ios15.0, compatible_max::ios16.6.1
+Icon: file:///Library/PreferenceBundles/CameraTweakPrefs.bundle/icon.png
